@@ -11,10 +11,11 @@
     - extract description from youtube link
     - feed description into awk/grep, extract the song and name of each item and output into file
     - batch search for each video on youtube.
-    - pipe the first result (URL) into yt-dlp.
+    - retrieve the first result.
     - you now have a playlist of music!!!
 
 **TODO**
+    - add logic to set metadata (song name, artist, etc) where applicable
 
 **ERRORS**
     - Sometimes the desired video is second to a less desirable one (the first result).
@@ -28,4 +29,7 @@
     length of title(?), etc. and pick the ideal one, however that is calculated.
 
 **IDEAS**
+    - Logic to choose between search filtering for relevance or popularity, based on which result matches the query (among other identifiers)
+    - Retrieve/add thumbnail or album cover where applicable.
+    - Add song/artist names to metadata
 
